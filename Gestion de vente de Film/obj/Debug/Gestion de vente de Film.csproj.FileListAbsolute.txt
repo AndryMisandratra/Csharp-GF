@@ -1,0 +1,22 @@
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\bin\Debug\Gestion de vente de Film.exe.config
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\bin\Debug\VenteFilm.mdf
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\bin\Debug\VenteFilm_log.ldf
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\bin\Debug\Gestion de vente de Film.exe
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\bin\Debug\Gestion de vente de Film.pdb
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion de vente de Film.csprojResolveAssemblyReference.cache
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion_de_vente_de_Film.Login.resources
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion_de_vente_de_Film.Properties.Resources.resources
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion de vente de Film.csproj.GenerateResource.Cache
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion de vente de Film.exe
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion de vente de Film.pdb
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion_de_vente_de_Film.Admin.resources
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion_de_vente_de_Film.Control.utilisateur.resources
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion_de_vente_de_Film.Control.Acceuil.resources
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion_de_vente_de_Film.Control.Commande.resources
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion_de_vente_de_Film.Control.Film.resources
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\bin\Debug\aa-DJ\Gestion de vente de Film.resources.dll
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion_de_vente_de_Film.Admin.aa-DJ.resources
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\aa-DJ\Gestion de vente de Film.resources.dll
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\bin\Debug\fr-FR\Gestion de vente de Film.resources.dll
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\Gestion_de_vente_de_Film.Admin.fr-FR.resources
+D:\L2 DA2I 2024_2025\C#\Projet\Gestion de vente de Film\Gestion de vente de Film\obj\Debug\fr-FR\Gestion de vente de Film.resources.dll
